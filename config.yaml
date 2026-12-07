@@ -1,0 +1,25 @@
+# Déclaration du cours, en deux sections. Vérifiée à chaque push qui la modifie
+# (workflow « Vérifier »). Voir le chapitre 00-Creer-un-depot-de-cours.md du
+# template Template-Cours-Public.
+#
+# - course : ce que vise le cours. Recopiée à chaque version dans sa partie
+#   pédagogique, le dépôt privé <ce-dépôt>-Peda, où elle sert à produire
+#   RNCP.yaml et le syllabus.
+# - credits : qui signe le cours, et avec quels comptes GitHub.
+course:
+  name: "Les fondamentaux des réseaux"
+  RNCP:     ## liste des titres RNCP dans lesquels ce cours entre
+    - RNCP42463
+    - RNCP37680
+  RNCPBloc: [] ## liste éventuelle des blocs optionnels visés ; cette liste peut être vide
+  timing: 0.5 ## durée prévue en jours
+  location: "mixte" ## facultatif : "présentiel", "distanciel" ou "mixte" (défaut : "mixte")
+  supervision: "formateur" ## facultatif : "formateur" (avec formateur ou formatrice), "autonomie",
+                           ## ou "autoformation" (auto-formation connexe à un cours) ; défaut : "formateur"
+
+credits:
+  authors: ## signataires du cours, dans l'ordre où ils doivent apparaître
+    - name: Jean-François Vial
+      github: ## comptes GitHub avec lesquels il commite, pour reconnaître ses commits
+        - JeffDiginamic
+        - j33f
